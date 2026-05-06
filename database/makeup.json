@@ -1,0 +1,276 @@
+[
+  {
+    "title": "Fenty Glow Gloss Bomb",
+    "image": "http://localhost:3001/public/img-prodotti/Fenty_Glow_Gloss_Bomb.png",
+    "category": "Labbra",
+    "brand": "Fenty Beauty",
+    "price": 21,
+    "skinType": "Tutte",
+    "rating": 5,
+    "description": "Gloss labbra ultra brillante e nutriente."
+  },
+  {
+    "title": "Airbrush Flawless Foundation",
+    "image": "http://localhost:3001/public/img-prodotti/Airbrush_Flawless_Foundation.png",
+    "category": "Viso",
+    "brand": "Charlotte Tilbury",
+    "price": 49,
+    "skinType": "Grassa",
+    "rating": 4.8,
+    "description": "Fondotinta a copertura totale effetto seta."
+  },
+  {
+    "title": "Better Than Sex Mascara",
+    "image": "http://localhost:3001/public/img-prodotti/Better_Than_Sex_Mascara.png",
+    "category": "Occhi",
+    "brand": "Too Faced",
+    "price": 30,
+    "skinType": "Tutte",
+    "rating": 4.2,
+    "description": "Mascara volumizzante per ciglia spettacolari."
+  },
+  {
+    "title": "Soft Pinch Liquid Blush",
+    "image": "http://localhost:3001/public/img-prodotti/Soft_Pinch_Liquid_Blush.png",
+    "category": "Viso",
+    "brand": "Rare Beauty",
+    "price": 26,
+    "skinType": "Tutte",
+    "rating": 4.9,
+    "description": "Blush liquido a lunga tenuta altamente pigmentato."
+  },
+  {
+    "title": "Shape Tape Concealer",
+    "category": "Viso",
+    "brand": "Tarte",
+    "price": 32,
+    "skinType": "Mista",
+    "rating": 4.7,
+    "description": "Correttore iconico super coprente."
+  },
+  {
+    "title": "Lip Comfort Oil",
+    "category": "Labbra",
+    "brand": "Clarins",
+    "price": 28,
+    "skinType": "Secca",
+    "rating": 4.6,
+    "description": "Olio labbra colorato che idrata in profondità."
+  },
+  {
+    "title": "Lash Idôle Mascara",
+    "category": "Occhi",
+    "brand": "Lancôme",
+    "price": 33,
+    "skinType": "Tutte",
+    "rating": 4.5,
+    "description": "Mascara effetto lifting e volume senza grumi."
+  },
+  {
+    "title": "Hoola Bronzer",
+    "category": "Viso",
+    "brand": "Benefit",
+    "price": 37,
+    "skinType": "Tutte",
+    "rating": 4.4,
+    "description": "Terra abbronzante opaca naturale."
+  },
+  {
+    "title": "Stay Vulnerable Cream Blush",
+    "category": "Viso",
+    "brand": "Rare Beauty",
+    "price": 24,
+    "skinType": "Sensibile",
+    "rating": 4.3,
+    "description": "Blush in crema leggero effetto seconda pelle."
+  },
+  {
+    "title": "Unstoppable Eyeliner",
+    "category": "Occhi",
+    "brand": "Maybelline",
+    "price": 10,
+    "skinType": "Tutte",
+    "rating": 4.0,
+    "description": "Matita occhi automatica a lunga tenuta."
+  },
+  {
+    "title": "Dior Addict Lip Glow",
+    "category": "Labbra",
+    "brand": "Dior",
+    "price": 42,
+    "skinType": "Tutte",
+    "rating": 4.9,
+    "description": "Balsamo labbra ravviva-colore idratante."
+  },
+  {
+    "title": "Pro Filt'r Primer",
+    "category": "Viso",
+    "brand": "Fenty Beauty",
+    "price": 36,
+    "skinType": "Mista",
+    "rating": 4.4,
+    "description": "Primer viso opacizzante anti-pori."
+  },
+  {
+    "title": "Naked Urban Decay Palette",
+    "category": "Occhi",
+    "brand": "Urban Decay",
+    "price": 58,
+    "skinType": "Tutte",
+    "rating": 4.8,
+    "description": "Palette di ombretti dai toni neutri e brillanti."
+  },
+  {
+    "title": "Matte Revolution Lipstick",
+    "category": "Labbra",
+    "brand": "Charlotte Tilbury",
+    "price": 35,
+    "skinType": "Tutte",
+    "rating": 4.7,
+    "description": "Rossetto opaco idratante dal finish vellutato."
+  },
+  {
+    "title": "Double Wear Stay-in-Place",
+    "category": "Viso",
+    "brand": "Estée Lauder",
+    "price": 52,
+    "skinType": "Grassa",
+    "rating": 4.8,
+    "description": "Fondotinta iconico a lunghissima tenuta."
+  },
+  {
+    "title": "Cloud Paint",
+    "category": "Viso",
+    "brand": "Glossier",
+    "price": 22,
+    "skinType": "Secca",
+    "rating": 4.6,
+    "description": "Blush in gel-crema facile da sfumare."
+  },
+  {
+    "title": "Boy Brow",
+    "category": "Occhi",
+    "brand": "Glossier",
+    "price": 18,
+    "skinType": "Tutte",
+    "rating": 4.5,
+    "description": "Gel sopracciglia modellante e volumizzante."
+  },
+  {
+    "title": "Orgasm Blush",
+    "category": "Viso",
+    "brand": "NARS",
+    "price": 34,
+    "skinType": "Tutte",
+    "rating": 4.9,
+    "description": "Il blush rosa pesca con riflessi dorati più famoso."
+  },
+  {
+    "title": "Radiant Creamy Concealer",
+    "category": "Viso",
+    "brand": "NARS",
+    "price": 31,
+    "skinType": "Tutte",
+    "rating": 4.8,
+    "description": "Correttore illuminante multi-azione."
+  },
+  {
+    "title": "Tattoo Liner",
+    "category": "Occhi",
+    "brand": "KVD Beauty",
+    "price": 25,
+    "skinType": "Tutte",
+    "rating": 4.6,
+    "description": "Eyeliner liquido con punta a pennello ultra preciso."
+  },
+  {
+    "title": "Backstage Face & Body",
+    "category": "Viso",
+    "brand": "Dior",
+    "price": 45,
+    "skinType": "Tutte",
+    "rating": 4.7,
+    "description": "Fondotinta modulabile per viso e corpo."
+  },
+  {
+    "title": "Aroma Lipstick",
+    "category": "Labbra",
+    "brand": "Espressoh",
+    "price": 19,
+    "skinType": "Tutte",
+    "rating": 4.2,
+    "description": "Tinta labbra leggera dal finish naturale."
+  },
+  {
+    "title": "They're Real! Mascara",
+    "category": "Occhi",
+    "brand": "Benefit",
+    "price": 29,
+    "skinType": "Tutte",
+    "rating": 4.3,
+    "description": "Mascara allungante e incurvante."
+  },
+  {
+    "title": "Glow Screen SPF 30",
+    "category": "Viso",
+    "brand": "Supergoop!",
+    "price": 38,
+    "skinType": "Secca",
+    "rating": 4.5,
+    "description": "Primer solare illuminante effetto rugiada."
+  },
+  {
+    "title": "Luminous Silk Foundation",
+    "category": "Viso",
+    "brand": "Armani Beauty",
+    "price": 60,
+    "skinType": "Tutte",
+    "rating": 4.9,
+    "description": "Fondotinta leggero per una pelle radiosa."
+  },
+  {
+    "title": "Superstay Matte Ink",
+    "category": "Labbra",
+    "brand": "Maybelline",
+    "price": 12,
+    "skinType": "Tutte",
+    "rating": 4.4,
+    "description": "Rossetto liquido tinta unita a tenuta 24 ore."
+  },
+  {
+    "title": "Chocolate Bar Palette",
+    "category": "Occhi",
+    "brand": "Too Faced",
+    "price": 50,
+    "skinType": "Tutte",
+    "rating": 4.7,
+    "description": "Palette ombretti profumata al vero cacao."
+  },
+  {
+    "title": "Ambient Lighting Powder",
+    "category": "Viso",
+    "brand": "Hourglass",
+    "price": 54,
+    "skinType": "Tutte",
+    "rating": 4.8,
+    "description": "Cipria illuminante che perfeziona l'incarnato."
+  },
+  {
+    "title": "Benetint Lip & Cheek",
+    "category": "Viso",
+    "brand": "Benefit",
+    "price": 24,
+    "skinType": "Tutte",
+    "rating": 4.5,
+    "description": "Tinta liquida per guance e labbra color ciliegia."
+  },
+  {
+    "title": "Ultra HD Setting Powder",
+    "category": "Viso",
+    "brand": "Make Up For Ever",
+    "price": 39,
+    "skinType": "Mista",
+    "rating": 4.6,
+    "description": "Cipria invisibile fissante effetto levigato."
+  }
+]
