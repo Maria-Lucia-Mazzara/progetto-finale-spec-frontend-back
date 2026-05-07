@@ -41,6 +41,7 @@
   },
   {
     "title": "Shape Tape Concealer",
+    "image": "http://localhost:3001/public/img-prodotti/Shape_Tape_Concealer.png",
     "category": "Viso",
     "brand": "Tarte",
     "price": 32,
@@ -50,6 +51,7 @@
   },
   {
     "title": "Lip Comfort Oil",
+    "image": "http://localhost:3001/public/img-prodotti/Lip_Comfort_Oil.png",
     "category": "Labbra",
     "brand": "Clarins",
     "price": 28,
@@ -59,6 +61,7 @@
   },
   {
     "title": "Lash Idôle Mascara",
+    "image": "http://localhost:3001/public/img-prodotti/Lash_Idôle_Mascara.png",
     "category": "Occhi",
     "brand": "Lancôme",
     "price": 33,
@@ -68,6 +71,7 @@
   },
   {
     "title": "Hoola Bronzer",
+    "image": "http://localhost:3001/public/img-prodotti/Hoola_Bronzer.png",
     "category": "Viso",
     "brand": "Benefit",
     "price": 37,
@@ -77,6 +81,7 @@
   },
   {
     "title": "Stay Vulnerable Cream Blush",
+    "image": "http://localhost:3001/public/img-prodotti/Stay_Vulnerable_Cream_Blus.png",
     "category": "Viso",
     "brand": "Rare Beauty",
     "price": 24,
@@ -86,6 +91,7 @@
   },
   {
     "title": "Unstoppable Eyeliner",
+    "image": "http://localhost:3001/public/img-prodotti/Unstoppable_Eyeliner.png",
     "category": "Occhi",
     "brand": "Maybelline",
     "price": 10,
@@ -95,6 +101,7 @@
   },
   {
     "title": "Dior Addict Lip Glow",
+    "image": "http://localhost:3001/public/img-prodotti/Dior_Addict_Lip_Glow.png",
     "category": "Labbra",
     "brand": "Dior",
     "price": 42,
@@ -104,6 +111,7 @@
   },
   {
     "title": "Pro Filt'r Primer",
+    "image": "http://localhost:3001/public/img-prodotti/Pro_Filt'r_Primer.png",
     "category": "Viso",
     "brand": "Fenty Beauty",
     "price": 36,
@@ -113,6 +121,7 @@
   },
   {
     "title": "Naked Urban Decay Palette",
+    "image": "http://localhost:3001/public/img-prodotti/Naked_Urban_Decay_Palette.png",
     "category": "Occhi",
     "brand": "Urban Decay",
     "price": 58,
@@ -122,6 +131,7 @@
   },
   {
     "title": "Matte Revolution Lipstick",
+    "image": "http://localhost:3001/public/img-prodotti/Matte_Revolution_Lipstick.png",
     "category": "Labbra",
     "brand": "Charlotte Tilbury",
     "price": 35,
@@ -131,6 +141,7 @@
   },
   {
     "title": "Double Wear Stay-in-Place",
+    "image": "http://localhost:3001/public/img-prodotti/Double_Wear_Stay-in-Place.png",
     "category": "Viso",
     "brand": "Estée Lauder",
     "price": 52,
@@ -140,6 +151,7 @@
   },
   {
     "title": "Cloud Paint",
+    "image": "http://localhost:3001/public/img-prodotti/Cloud_Paint.png",
     "category": "Viso",
     "brand": "Glossier",
     "price": 22,
@@ -149,6 +161,7 @@
   },
   {
     "title": "Boy Brow",
+    "image": "http://localhost:3001/public/img-prodotti/Boy_Brow.png",
     "category": "Occhi",
     "brand": "Glossier",
     "price": 18,
@@ -158,6 +171,7 @@
   },
   {
     "title": "Orgasm Blush",
+    "image": "http://localhost:3001/public/img-prodotti/Orgasm_Blush.png",
     "category": "Viso",
     "brand": "NARS",
     "price": 34,
@@ -167,6 +181,7 @@
   },
   {
     "title": "Radiant Creamy Concealer",
+    "image": "http://localhost:3001/public/img-prodotti/Radiant_Creamy_Concealer.png",
     "category": "Viso",
     "brand": "NARS",
     "price": 31,
@@ -176,6 +191,7 @@
   },
   {
     "title": "Tattoo Liner",
+    "image": "http://localhost:3001/public/img-prodotti/Tattoo_Liner.png",
     "category": "Occhi",
     "brand": "KVD Beauty",
     "price": 25,
@@ -185,6 +201,7 @@
   },
   {
     "title": "Backstage Face & Body",
+    "image": "http://localhost:3001/public/img-prodotti/Backstage_Face & Body.png",
     "category": "Viso",
     "brand": "Dior",
     "price": 45,
@@ -194,6 +211,7 @@
   },
   {
     "title": "Aroma Lipstick",
+    "image": "http://localhost:3001/public/img-prodotti/Aroma_Lipstick.png",
     "category": "Labbra",
     "brand": "Espressoh",
     "price": 19,
@@ -203,6 +221,7 @@
   },
   {
     "title": "They're Real! Mascara",
+    "image": "http://localhost:3001/public/img-prodotti/They're_Real!_Mascara.png",
     "category": "Occhi",
     "brand": "Benefit",
     "price": 29,
@@ -212,6 +231,7 @@
   },
   {
     "title": "Glow Screen SPF 30",
+    "image": "http://localhost:3001/public/img-prodotti/Glow_Screen_SPF_30.png",
     "category": "Viso",
     "brand": "Supergoop!",
     "price": 38,
@@ -221,6 +241,7 @@
   },
   {
     "title": "Luminous Silk Foundation",
+    "image": "http://localhost:3001/public/img-prodotti/Luminous_Silk_Foundation.png",
     "category": "Viso",
     "brand": "Armani Beauty",
     "price": 60,
@@ -230,6 +251,7 @@
   },
   {
     "title": "Superstay Matte Ink",
+    "image": "http://localhost:3001/public/img-prodotti/Superstay_Matte_Ink.png",
     "category": "Labbra",
     "brand": "Maybelline",
     "price": 12,
@@ -239,6 +261,7 @@
   },
   {
     "title": "Chocolate Bar Palette",
+    "image": "http://localhost:3001/public/img-prodotti/Chocolate_Bar_Palette.png",
     "category": "Occhi",
     "brand": "Too Faced",
     "price": 50,
@@ -248,6 +271,7 @@
   },
   {
     "title": "Ambient Lighting Powder",
+    "image": "http://localhost:3001/public/img-prodotti/Ambient_Lighting_Powder.png",
     "category": "Viso",
     "brand": "Hourglass",
     "price": 54,
@@ -257,6 +281,7 @@
   },
   {
     "title": "Benetint Lip & Cheek",
+    "image": "http://localhost:3001/public/img-prodotti/Benetint_Lip & Cheek.png",
     "category": "Viso",
     "brand": "Benefit",
     "price": 24,
@@ -266,6 +291,7 @@
   },
   {
     "title": "Ultra HD Setting Powder",
+    "image": "http://localhost:3001/public/img-prodotti/Ultra_HD_Setting_Powder.png",
     "category": "Viso",
     "brand": "Make Up For Ever",
     "price": 39,
